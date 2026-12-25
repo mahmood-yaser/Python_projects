@@ -1,3 +1,5 @@
+from queue import PriorityQueue
+
 print(r'''
 *******************************************************************************
           |                   |                  |                     |
@@ -22,3 +24,19 @@ ____/______/______/______/______/_____"=.o|o_.--""___/______/______/______/____
 ''')
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.")
+first = input("right or left: ")
+if first == "right":
+    lake = input("You arrive at the treasure island, type swim or wait:")
+    if lake == "swim":
+        print("You at home")
+        door = input("You arrive at home, enter door code:")
+        if door == "r":
+            print("You won")
+        else:
+            print("You lost")
+    else:
+        print("You lost")
+else:
+    print("You lose")
+
+
