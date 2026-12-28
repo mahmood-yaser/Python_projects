@@ -59,3 +59,5 @@ if jo [a] == rock and sam [b] == rock:
     print("Tie, do again!")
 if jo [a] == paper and sam [b] == paper:
     print("Tie, do again!")
+
+

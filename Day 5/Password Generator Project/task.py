@@ -6,5 +6,20 @@ print("Welcome to the PyPassword Generator!")
 nr_letters = int(input("How many letters would you like in your password?\n"))
 nr_symbols = int(input(f"How many symbols would you like?\n"))
 nr_numbers = int(input(f"How many numbers would you like?\n"))
+import random
+x = random.choices(letters, k=nr_letters)
+y = random.choices(symbols, k=nr_symbols)
+z = random.choices(numbers, k=nr_numbers)
 
+a = x + y + z
+print(a)
+print(*(a))
+
+random.shuffle(a)
+print(*a)
+c = ""
+for i in a:
+    c+= i
+
+print(c)
 
